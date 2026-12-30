@@ -47,3 +47,17 @@ Job `Master_Data_Process`: `bronze -> silver -> gold`, with email notifications.
 - Surrogate keys are regenerated on each run. Next: stable keys and SCD Type 2.
 - No automated data quality checks or custom audit table yet.
 - Source database is simulated with CSV exports.
+
+## Screenshots
+
+### Pipeline run
+![Job run](Successfully%20Run.jpg)
+
+### Order & Sales
+![Sales dashboard](Dashboard%201.jpg)
+
+### Shipment & Delivery
+![Delivery dashboard](Dashboard%202.jpg)
+
+### Inventory & Warehouse
+![Inventory dashboard](Dashboard%203.jpg)
